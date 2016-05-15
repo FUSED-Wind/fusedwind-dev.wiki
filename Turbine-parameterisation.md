@@ -16,6 +16,7 @@ The major aim of this discussion is to extend the fused-wind framework to descri
     - Multiple simple objects is better than large complicated objects
 
 ## Philosophical Discussion Points
+
 1. Currently Fused wind only defines the full blade structure. However there should be a separate description for a cross section.
 
     1.1. This should be completely independent, such that there are no assumptions in either the whole blade or cross section description have no assumptions about the other parameter scheme.
