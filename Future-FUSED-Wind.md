@@ -1,7 +1,3 @@
-Welcome to the fusedwind-dev wiki!
-
-# Future FUSED-Wind
-
 For the new version of FUSED-Wind, we are focusing on a few basic concepts:
 
 1. a lighter weight interface with minimal to no openmdao.  
