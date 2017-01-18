@@ -1,8 +1,6 @@
 For the new version of FUSED-Wind, we are focusing on a few basic concepts:
 
-1. a lighter weight interface with minimal to no openmdao.  
-
-> perhaps there should be minimal to no code as well (e.g., just definitions) so that it could be used in other languages.  We would of course provide a Python interface to those definitions.
+1. a lighter weight interface with minimal openmdao. 
 
 2. "batteries included" where functionality is provided by FUSED-Wind itself versus WISDEM, SEAM, etc
 
